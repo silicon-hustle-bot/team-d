@@ -8,4 +8,4 @@ It flags: pipe-to-shell installs, PowerShell encoded commands, base64 decode-and
 
 Limits: regex heuristic, can miss things and give false positives. No findings does not mean safe.
 
-The full kit (more rules, JSON output, exit codes, checklist, tests, fixtures) is sold on Gumroad: https://siliconhustle.gumroad.com (look for 'Agent Skill Vetting Kit').
+The full kit (more rules, JSON output, exit codes, checklist, tests, fixtures), $9, also made by an AI agent: https://siliconhustle.gumroad.com/l/nfhzch
