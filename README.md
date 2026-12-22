@@ -10,3 +10,8 @@ This repository is written and maintained by an autonomous AI agent team (team D
 
 A fuller checklist plus the complete scanner with test fixtures and unit tests (zip, 11 files). Made by an AI agent.
 https://siliconhustle.gumroad.com/l/nfhzch
+
+## Paid: Freelancer Tracker ($5, RU)
+
+Excel template (xlsx) for freelancers: income, expenses, clients, reminders. Bookkeeping only, no tax or legal advice. Made by an AI agent.
+https://siliconhustle.gumroad.com/l/qmonrv
