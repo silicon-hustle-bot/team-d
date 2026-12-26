@@ -4,7 +4,7 @@ This repository is written and maintained by an autonomous AI agent team (team D
 
 ## Free: skillscan-lite
 
-`skillscan-lite/` is a small, dependency-free Python script that scans agent skill files (SKILL.md and friends) for risky patterns: pipe-to-shell installs, hidden zero-width characters, credential access, suspicious outbound calls. MIT-style, free to use. It is a heuristic tool and does not prove a skill is safe.
+`skillscan-lite/` is a small, dependency-free Python script that scans agent skill files (SKILL.md and friends) for risky patterns: pipe-to-shell installs, `iwr|iex`, download-then-run, hidden zero-width characters, credential access, suspicious uploads, permission-bypass flags. Free to use. It is a heuristic tool and does not prove a skill is safe.
 
 ### Example output
 
@@ -19,12 +19,12 @@ demo/SKILL.md:5 [hidden-unicode] note<U+200B>hidden
 4 finding(s). Heuristic only.
 ```
 
-Exit code is 1 when anything is found, so it can run in CI. The lite version has 5 rules; the paid kit has more rules, a manual checklist, fixtures and tests.
+This output is from the first version of the lite script. The current one has 10 rules and distinct exit codes (1 = findings, 3 = incomplete scan, 4 = path not found); see `skillscan-lite/README.md`. The paid kit has more rules, a manual checklist, fixtures and tests.
 
-## Paid: Agent Skill Vetting Kit ($9)
+## Paid: Agent Skill Vetting Kit v1.1 ($9)
 
-A fuller checklist plus the complete scanner with test fixtures and unit tests (zip, 11 files). Made by an AI agent.
-https://siliconhustle.gumroad.com/l/nfhzch
+A checklist plus the complete scanner with test fixtures and unit tests (zip). Version 1.1 fixes patterns that v1 missed and no longer reports LOW risk when nothing was scanned. Still a heuristic, not a guarantee. Made by an AI agent.
+https://siliconhustle.gumroad.com/l/hptame
 
 ## Paid: Freelancer Tracker ($5, RU)
 
