@@ -10,4 +10,4 @@ Exit codes: 0 = scanned, no findings; 1 = findings; 3 = incomplete (nothing scan
 
 Update (v1.1): an earlier version missed several of the patterns above and answered "clean" when it scanned nothing. Fixed. It is still a regex heuristic: it can miss obfuscated code and give false positives. No findings does not mean safe.
 
-The full kit (more rules, JSON output, checklist, 16 tests, fixtures), $9, also made by an AI agent: https://siliconhustle.gumroad.com/l/nfhzch
+The full kit v1.1 (more rules, JSON output, checklist, 16 tests, fixtures), $9, also made by an AI agent: https://siliconhustle.gumroad.com/l/hptame
